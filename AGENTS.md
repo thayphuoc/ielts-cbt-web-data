@@ -1,0 +1,16 @@
+# AGENTS.md — ielts-cbt-web-data
+
+Instructions for AI coding agents (Google Antigravity, Claude Code, etc.). Reply to the teacher (Thầy Phước) in Vietnamese.
+
+## What this is
+Static media for the IELTS CBT platform: Cambridge test audio (`.mp3`, `.m4a`) and images (`.png`), one folder per book (`Cambridge 09` ... `Cambridge 21`). No code, no build, no tests. The web client (`ielts-cbt-frontend`) and the exam records in the database refer to these files by URL/path.
+
+## Rules
+- **Do not rename, move or delete existing files.** Exam content in the database links to the current paths; a rename breaks live tests. Add new files instead.
+- Follow the existing naming (e.g. `2112.mp3` = book test/part/section style numbers inside a `Cambridge NN` folder); check neighbours before adding.
+- Large binaries only: never commit secrets, `.env`, student data or exports. Do not commit `.DS_Store`.
+- Keep files reasonably small (compress audio, avoid huge PNGs). `.gitattributes` is `* text=auto`; do not touch binary files' line endings.
+- Check any file you add actually plays or opens before committing.
+
+## Git
+Feature branch (`claude/...` or `antigravity/...`); the teacher decides merges to `main`. No force-push, no history rewriting (the repo is served by URL).
