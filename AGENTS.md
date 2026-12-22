@@ -3,7 +3,7 @@
 Instructions for AI coding agents (Google Antigravity, Claude Code, etc.). Reply to the teacher (Thầy Phước) in Vietnamese.
 
 ## What this is
-Static media for the IELTS CBT platform: Cambridge test audio (`.mp3`, `.m4a`) and images (`.png`), one folder per book (`Cambridge 09` ... `Cambridge 21`). No code, no build, no tests. The web client (`ielts-cbt-frontend`) and the exam records in the database refer to these files by URL/path.
+Static media for the IELTS CBT platform: Cambridge test audio (`.mp3`, `.m4a`) and images (`.png`), one folder per book (`Cambridge 09` ... `Cambridge 21`), plus `Writing Task 1/` with the chart images of the Writing Task 1 bank (`WT_T1_001.png` ...). No code, no build, no tests. The web client (`ielts-cbt-frontend`) and the exam records in the database refer to these files by URL/path.
 
 ## Rules
 - **Do not rename, move or delete existing files.** Exam content in the database links to the current paths; a rename breaks live tests. Add new files instead.
